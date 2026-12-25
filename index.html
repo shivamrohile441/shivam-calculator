@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Simple JavaScript Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator">
+
+    <div class="display">
+        <div id="expression"></div>
+        <input id="screen" type="text" value="0" readonly>
+    </div>
+
+    <div class="keys">
+
+        <button class="clear" onclick="clearAll()">C</button>
+        <button class="back" onclick="backspace()">-></button>
+        <button class="operator" data-op="/" onclick="chooseOperator('/')">÷</button>
+        <button class="operator" data-op="*" onclick="chooseOperator('*')">×</button>
+
+        <button onclick="enterNumber('7')">7</button>
+        <button onclick="enterNumber('8')">8</button>
+        <button onclick="enterNumber('9')">9</button>
+        <button class="operator" data-op="-" onclick="chooseOperator('-')">-</button>
+
+        <button onclick="enterNumber('4')">4</button>
+        <button onclick="enterNumber('5')">5</button>
+        <button onclick="enterNumber('6')">6</button>
+        <button class="operator" data-op="+" onclick="chooseOperator('+')">+</button>
+
+        <button onclick="enterNumber('1')">1</button>
+        <button onclick="enterNumber('2')">2</button>
+        <button onclick="enterNumber('3')">3</button>
+        <button class="equal" onclick="calculate()">=</button>
+
+        <button class="zero" onclick="enterNumber('0')">0</button>
+        <button onclick="enterNumber('.')">.</button>
+
+    </div>
+</div>
+
+<p class="help">Enter number, choose operator and press =</p>
+
+<script src="script.js"></script>
+</body>
+</html>
